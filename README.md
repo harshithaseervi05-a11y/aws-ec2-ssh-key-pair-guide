@@ -1,35 +1,41 @@
-# EC2 Linux SSH with Key Pair
+# One EC2 Linux Instance — Connected 4 Different Ways
 
-My hands-on practice notes on connecting securely to an Amazon Linux 2023 EC2 instance using a key pair, with PuTTY and PowerShell.
+Hands-on AWS practice by **HARSHITHA B**, final-year ECE student interested in VLSI, embedded systems and cloud.
 
-## What I practised
+I launched one Amazon Linux 2023 EC2 instance (**harshitha-ec2-practice**, t3.micro, Asia Pacific Mumbai ap-south-1) with a key pair, connected to it in 4 different ways, practised Linux commands in every method, and terminated the instance after practice to save cost.
 
-- Launched an EC2 instance (Amazon Linux 2023, t3.micro) in Asia Pacific (Mumbai), ap-south-1
-- Created a key pair at launch and downloaded the .pem private key file
-- Allowed SSH on Port 22 from My IP only in the security group
-- Installed PuTTY and converted the .pem file to .ppk format with PuTTYgen
-- Connected with PuTTY (Host Name = public IP, Port 22, SSH, Auth - Credentials - .ppk) and logged in as ec2-user
-- Practised Linux commands: whoami, pwd, mkdir harshitha-lab, ls
-- Connected again from PowerShell with ssh -i using the .pem file
-- Terminated the practice instance after finishing
+## Methods practised
 
-## Golden rule
+- ✅ Method 1: Windows PowerShell SSH — created folder `aws1`
+- ✅ Method 2: Git Bash SSH — created folder `aws2`
+- ✅ Method 3: MobaXterm with private key — created folder `aws3`
+- ✅ Method 4: PuTTYgen (.pem → .ppk) + PuTTY — created folder `aws4`
 
-- .pem for PowerShell, Git Bash, MobaXterm and Linux
-- .ppk for PuTTY only
-- Never share your private key file
+Folders aws1, aws2, aws3 and aws4 were created with `mkdir` and verified with `ls` as proof of each connection.
 
-## Guide contents
+## Guide
 
-The 19-page PDF guide covers why a key pair is used, security group setup, .pem vs .ppk, PuTTYgen conversion, PuTTY and PowerShell connection steps with my masked screenshots, other connection options as guidance, troubleshooting, security lessons, interview Q&A and a final checklist.
+📘 [Harshitha-B-One-EC2-4-Ways-SSH-Guide.pdf](Harshitha-B-One-EC2-4-Ways-SSH-Guide.pdf) — 22-page visual infographic PDF with:
 
-## Security note
+- Screenshots in order with red-box highlights
+- .pem vs .ppk explained simply
+- Common SSH errors and fixes
+- Security rules: never share the private key, SSH Port 22 from My IP only
+- Production use cases
+- 14 interview questions with answers
+- Final checklist
 
-Public IPs, instance IDs, DNS names and fingerprints are masked in all screenshots. No private key contents are included.
+All IP addresses and instance IDs are masked in the guide.
 
-## About me
+## Key learning
 
-HARSHITHA B - final-year ECE student at Meenakshi College of Engineering, interested in VLSI, embedded systems and cloud.
+The private key stays on my laptop, the public key stays on the instance, and the private key file must never be shared. Terminate the instance after practice to avoid unnecessary charges.
+
+## Connect
 
 - LinkedIn: https://www.linkedin.com/in/harshitha-seervi9
 - GitHub: https://github.com/harshithaseervi05-a11y
+
+Special thanks to Ulhas Narwade sir for his guidance and encouragement, and Amazon Web Services (AWS) for a platform to learn by doing.
+
+#AWS #AmazonEC2 #Linux #SSH #PuTTY #CloudComputing #LearningInPublic #ECEStudent
