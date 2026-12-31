@@ -6,16 +6,16 @@ I launched one Amazon Linux 2023 EC2 instance (**harshitha-ec2-practice**, t3.mi
 
 ## Methods practised
 
-- ✅ Method 1: Windows PowerShell SSH — created folder `aws1`
-- ✅ Method 2: Git Bash SSH — created folder `aws2`
-- ✅ Method 3: MobaXterm with private key — created folder `aws3`
-- ✅ Method 4: PuTTYgen (.pem → .ppk) + PuTTY — created folder `aws4`
+- Method 1: Windows PowerShell SSH — created folder `aws1`
+- Method 2: Git Bash SSH — created folder `aws2`
+- Method 3: MobaXterm with private key — created folder `aws3`
+- Method 4: PuTTYgen (.pem to .ppk) + PuTTY — created folder `aws4`
 
 Folders aws1, aws2, aws3 and aws4 were created with `mkdir` and verified with `ls` as proof of each connection.
 
 ## Guide
 
-📘 [Harshitha-B-One-EC2-4-Ways-SSH-Guide.pdf](Harshitha-B-One-EC2-4-Ways-SSH-Guide.pdf) — 22-page visual infographic PDF with:
+[Harshitha-B-One-EC2-4-Ways-SSH-Guide.pdf](Harshitha-B-One-EC2-4-Ways-SSH-Guide.pdf) — 22-page visual guide with:
 
 - Screenshots in order with red-box highlights
 - .pem vs .ppk explained simply
@@ -33,8 +33,9 @@ The private key stays on my laptop, the public key stays on the instance, and th
 
 ## Connect
 
-- LinkedIn: https://www.linkedin.com/in/harshitha-seervi9
+- LinkedIn: https://www.linkedin.com/in/harshitha-seervi--/
 - GitHub: https://github.com/harshithaseervi05-a11y
+- AWS Builder Center: https://builder.aws.com/community/@harshithaseervi09
 
 Special thanks to Ulhas Narwade sir for his guidance and encouragement, and Amazon Web Services (AWS) for a platform to learn by doing.
 
